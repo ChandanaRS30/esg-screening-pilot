@@ -1,0 +1,7 @@
+issuer_id,metric,value,evidence,extractor,confidence,verified,review_status
+ISS010,thermal_coal_revenue_pct,18.2,"In the reporting year, thermal coal accounted for 18.2% of group revenue, down from 21% the year before.",rules,0.9,True,PENDING_HUMAN_REVIEW
+ISS010,scope1_2_tco2e,2100000.0,"Scope 1 and 2 emissions totalled 2,100,000 tCO2e, a 4% reduction compared to 2024.",rules,0.85,True,PENDING_HUMAN_REVIEW
+ISS011,controversial_weapons,no,"Lumen Retail has no involvement in controversial weapons, including cluster munitions, anti-personnel mines, and biological or chemical weapons.",rules,0.8,True,PENDING_HUMAN_REVIEW
+ISS011,scope1_2_tco2e,97000.0,"Combined Scope 1 and Scope 2 emissions were 97,000 tCO2e.",rules,0.85,True,PENDING_HUMAN_REVIEW
+ISS022,thermal_coal_revenue_pct,7.4,"Der Anteil der Kraftwerkskohle am Konzernumsatz lag 2025 bei 7,4 %.",rules,0.9,True,PENDING_HUMAN_REVIEW
+ISS022,scope1_2_tco2e,3900000.0,Die Scope-1- und Scope-2-Emissionen beliefen sich auf 3.900.000 t CO2e.,rules,0.85,True,PENDING_HUMAN_REVIEW

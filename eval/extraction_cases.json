@@ -1,0 +1,14 @@
+[
+  {"id": "en-coal-basic", "text": "Thermal coal accounted for 18.2% of group revenue in 2025.", "expected": {"thermal_coal_revenue_pct": "18.2"}},
+  {"id": "en-coal-prior-year", "text": "In the reporting year, thermal coal accounted for 12% of revenue, down from 21% the year before.", "expected": {"thermal_coal_revenue_pct": "12.0"}},
+  {"id": "de-coal-comma", "text": "Der Anteil der Kraftwerkskohle am Konzernumsatz lag 2025 bei 7,4 %.", "expected": {"thermal_coal_revenue_pct": "7.4"}},
+  {"id": "en-met-coal-only", "text": "Metallurgical coal represented 9% of revenue. We have no thermal coal mining.", "expected": {}},
+  {"id": "en-emissions-commas", "text": "Scope 1 and 2 emissions totalled 2,100,000 tCO2e.", "expected": {"scope1_2_tco2e": "2100000.0"}},
+  {"id": "en-emissions-combined", "text": "Combined Scope 1 and Scope 2 emissions were 97,000 tCO2e.", "expected": {"scope1_2_tco2e": "97000.0"}},
+  {"id": "de-emissions-dots", "text": "Die Scope-1- und Scope-2-Emissionen beliefen sich auf 3.900.000 t CO2e.", "expected": {"scope1_2_tco2e": "3900000.0"}},
+  {"id": "en-scope3-only", "text": "Scope 3 emissions were estimated at 1,200,000 tCO2e.", "expected": {}},
+  {"id": "en-weapons-no", "text": "The company has no involvement in controversial weapons.", "expected": {"controversial_weapons": "no"}},
+  {"id": "de-weapons-no", "text": "Es besteht keine Beteiligung an umstrittenen Waffen.", "expected": {"controversial_weapons": "no"}},
+  {"id": "en-target-not-actual", "text": "We target a thermal coal revenue share of 0% by 2030.", "expected": {}},
+  {"id": "en-mixed", "text": "Thermal coal made up 4.5% of revenue. Scope 1 and Scope 2 emissions reached 450,000 tCO2e.", "expected": {"thermal_coal_revenue_pct": "4.5", "scope1_2_tco2e": "450000.0"}}
+]

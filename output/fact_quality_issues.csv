@@ -1,0 +1,9 @@
+issuer_id,check,field,detail,severity
+ISS010,completeness,thermal_coal_revenue_pct,screening input missing,blocking
+ISS022,completeness,thermal_coal_revenue_pct,screening input missing,blocking
+ISS011,completeness,controversial_weapons,screening input missing,blocking
+ISS009,uniqueness,issuer_id,duplicate record,blocking
+ISS019,validity,esg_score,140 outside 0-100,warning
+ISS020,validity,scope1_2_tco2e,negative emissions -5000,blocking
+ISS018,freshness,data_as_of,data is 518 days old,blocking
+PORTFOLIO,consistency,portfolio_weight_pct,weights sum to 90.0%,warning

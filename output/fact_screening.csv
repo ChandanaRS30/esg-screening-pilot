@@ -1,0 +1,23 @@
+issuer_id,issuer_name,sector,portfolio_weight_pct,status,exclusion_reasons,review_reasons
+ISS001,Nordwind Energie AG,Utilities,4.0,ELIGIBLE,,
+ISS002,Kohlegrund Power SE,Utilities,3.5,EXCLUDED,COAL: Thermal coal revenue above 10%,
+ISS003,Alpina Tabakwerke AG,Consumer Staples,2.0,EXCLUDED,TOBACCO: Tobacco revenue above 5%,
+ISS004,Helix Defence Systems plc,Industrials,1.5,EXCLUDED,WEAPONS: Involvement in controversial weapons,
+ISS005,Rheinbahn Logistik GmbH,Industrials,5.0,ELIGIBLE,,
+ISS006,Solaris Grid NV,Utilities,6.0,ELIGIBLE,,
+ISS007,Baltic Shipping AB,Industrials,1.0,EXCLUDED,UNGC: Severe UN Global Compact violation,
+ISS008,Mediterra Pharma SpA,Health Care,7.0,ELIGIBLE,,
+ISS009,Vertex Software AG,Information Technology,8.0,NEEDS_REVIEW,,data quality: duplicate record
+ISS010,Carbonia Mining Ltd,Materials,2.5,NEEDS_REVIEW,,missing thermal_coal_revenue_pct
+ISS011,Lumen Retail SE,Consumer Discretionary,4.5,NEEDS_REVIEW,,missing controversial_weapons
+ISS012,Ostsee Wind GmbH,Utilities,5.5,ELIGIBLE,,
+ISS013,Atlas Cement SA,Materials,2.0,ELIGIBLE,,
+ISS014,Nova Bank AG,Financials,9.0,ELIGIBLE,,
+ISS015,Polar Foods ASA,Consumer Staples,3.0,ELIGIBLE,,
+ISS016,Iberia Steel SA,Materials,2.0,EXCLUDED,COAL: Thermal coal revenue above 10%,
+ISS017,Quantum Chips BV,Information Technology,6.5,ELIGIBLE,,
+ISS018,Danube Telecom AG,Communication Services,4.0,NEEDS_REVIEW,,data quality: data is 518 days old
+ISS019,Greenfield REIT plc,Real Estate,3.0,ELIGIBLE,,
+ISS020,Saxonia Chemie AG,Materials,3.5,NEEDS_REVIEW,,data quality: negative emissions -5000
+ISS021,Aurora Health plc,Health Care,5.0,ELIGIBLE,,
+ISS022,Tatra Energy as,Utilities,1.5,NEEDS_REVIEW,,missing thermal_coal_revenue_pct
